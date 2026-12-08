@@ -3087,3 +3087,9 @@
 {"date": "2026-12-08", "id": "7d27fffa3906", "status": "expired", "url": "https://www.theverge.com/tech/1039851/major-tech-outages"}
 {"date": "2026-12-08", "id": "28c764e2cf8a", "status": "expired", "url": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music"}
 {"date": "2026-12-08", "id": "068e4abf4e0f", "status": "expired", "url": "https://www.hrdive.com/spons/ai-manager-burnout-and-workforce-mental-health-in-2027/875210/"}
+{"id": "c6e4481cfd04", "published": "2026-12-08", "status": "published", "url": "https://platformengineering.org/blog/introducing-agent-substrate-running-millions-of-agents-on-kubernetes"}
+{"id": "ed4c87289107", "published": "2026-12-08", "status": "published", "url": "https://arize.com/blog/eval-driven-ci-cd/"}
+{"id": "569ec658822f", "published": "2026-12-08", "status": "published", "url": "https://www.infoq.com/articles/engineering-shifting-ground-article-series/"}
+{"id": "c82667bcc54d", "published": "2026-12-08", "status": "published", "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/"}
+{"id": "e4e9d3d1d3e0", "published": "2026-12-08", "status": "published", "url": "https://stackoverflow.blog/2026/12/08/the-real-economics-of-ai-inference/"}
+{"entity": "github:magnitudedev/magnitude", "id": "0241e600b90d", "published": "2026-12-08", "status": "published", "url": "https://github.com/magnitudedev/magnitude"}
