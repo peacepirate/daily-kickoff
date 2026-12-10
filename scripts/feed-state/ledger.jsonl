@@ -3139,3 +3139,8 @@
 {"date": "2026-12-10", "id": "11b382914bbe", "status": "expired", "url": "https://www.infoq.com/presentations/ai-engineering-culture/"}
 {"date": "2026-12-10", "id": "0d6037370fa1", "status": "expired", "url": "https://www.wired.com/story/jensen-huang-nvidia-us-national-security-risks/"}
 {"date": "2026-12-10", "id": "09e62d6e1116", "status": "expired", "url": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban"}
+{"id": "31f3515a98a5", "published": "2026-12-10", "status": "published", "url": "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/"}
+{"id": "ac7a68b2b732", "published": "2026-12-10", "status": "published", "url": "https://www.zyte.com/blog/websites-judge-your-session-not-your-request/"}
+{"id": "dded7c688787", "published": "2026-12-10", "status": "published", "url": "https://platformengineering.org/blog/four-signs-infrastructure-workflows-outgrown-glue-logic"}
+{"id": "994ab631e58e", "published": "2026-12-10", "status": "published", "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/"}
+{"entity": "github:koala73/worldmonitor", "id": "5fce3c914fe9", "published": "2026-12-10", "status": "published", "url": "https://github.com/koala73/worldmonitor"}
