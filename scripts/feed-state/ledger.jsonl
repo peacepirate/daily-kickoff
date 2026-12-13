@@ -3184,3 +3184,8 @@
 {"date": "2026-12-13", "id": "93d00131d0c4", "status": "expired", "url": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/"}
 {"date": "2026-12-13", "id": "2c64c659695d", "status": "expired", "url": "https://www.therobotreport.com/gxo-doubling-down-on-robotics-in-2027/"}
 {"date": "2026-12-13", "id": "1d140bb3b26b", "status": "expired", "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini"}
+{"id": "6cdfccfe5e21", "published": "2026-12-13", "status": "published", "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"}
+{"id": "140b38237023", "published": "2026-12-13", "status": "published", "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/"}
+{"id": "1f6c931bd61d", "published": "2026-12-13", "status": "published", "url": "https://spectrum.ieee.org/russian-data-centers-drone-attacks"}
+{"id": "5333c8c95fdb", "published": "2026-12-13", "status": "published", "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/"}
+{"entity": "github:keygraphhq/shannon", "id": "cc3eedd955ec", "published": "2026-12-13", "status": "published", "url": "https://github.com/KeygraphHQ/shannon"}
