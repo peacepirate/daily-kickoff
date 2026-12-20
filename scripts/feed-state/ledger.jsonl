@@ -3330,3 +3330,8 @@
 {"date": "2026-12-19", "id": "24de8b658c51", "status": "expired", "url": "https://www.mckinsey.com/industries/public-sector/our-insights/heeding-the-call-to-serve-an-interview-with-doug-beck"}
 {"date": "2026-12-19", "id": "1e2c07dd0796", "status": "expired", "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/"}
 {"date": "2026-12-19", "id": "1d455940003f", "status": "expired", "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"}
+{"id": "eadb47193f17", "published": "2026-12-19", "status": "published", "url": "https://www.infoq.com/news/2026/12/openai-software-factory/"}
+{"id": "2a5db315a1e1", "published": "2026-12-19", "status": "published", "url": "https://www.together.ai/blog/multi-cluster-fine-tuning"}
+{"id": "7d29e0d96432", "published": "2026-12-19", "status": "published", "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/"}
+{"id": "12b34254f509", "published": "2026-12-19", "status": "published", "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/"}
+{"entity": "github:0x4m4/hexstrike-ai", "id": "0159e9e3e498", "published": "2026-12-19", "status": "published", "url": "https://github.com/0x4m4/hexstrike-ai"}
