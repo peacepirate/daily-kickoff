@@ -3382,3 +3382,6 @@
 {"date": "2026-12-22", "id": "37a15557d782", "status": "expired", "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"}
 {"date": "2026-12-22", "id": "2d5f451276cd", "status": "expired", "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"}
 {"date": "2026-12-22", "id": "25187c8352bb", "status": "expired", "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"}
+{"id": "48563e6cfd42", "published": "2026-12-22", "status": "published", "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"}
+{"id": "4e36f94c17ed", "published": "2026-12-22", "status": "published", "url": "https://www.ciodive.com/news/technical-debt-ai-generated-code/886497/"}
+{"entity": "github:nvidia/noca", "id": "a8aa45452481", "published": "2026-12-22", "status": "published", "url": "https://github.com/NVIDIA/NOCA"}
