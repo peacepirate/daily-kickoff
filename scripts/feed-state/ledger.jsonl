@@ -3385,3 +3385,30 @@
 {"id": "48563e6cfd42", "published": "2026-12-22", "status": "published", "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"}
 {"id": "4e36f94c17ed", "published": "2026-12-22", "status": "published", "url": "https://www.ciodive.com/news/technical-debt-ai-generated-code/886497/"}
 {"entity": "github:nvidia/noca", "id": "a8aa45452481", "published": "2026-12-22", "status": "published", "url": "https://github.com/NVIDIA/NOCA"}
+{"date": "2026-12-23", "id": "ffdd8e8a2656", "status": "expired", "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"}
+{"date": "2026-12-23", "id": "fcecf977a6c5", "status": "expired", "url": "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/"}
+{"date": "2026-12-23", "id": "f58d010746db", "status": "expired", "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"}
+{"date": "2026-12-23", "id": "f3ce020785b1", "status": "expired", "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"}
+{"date": "2026-12-23", "id": "f30b1139a840", "status": "expired", "url": "https://www.ciodive.com/news/us-bank-new-chief-information-tech-officer/876532/"}
+{"date": "2026-12-23", "id": "da3fef8d914d", "status": "expired", "url": "https://www.infoq.com/articles/dependable-ai-sealed-decision-manifests/"}
+{"date": "2026-12-23", "id": "ca8ac3123d97", "status": "expired", "url": "https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/more-than-machines-building-community-on-the-gym-floor"}
+{"date": "2026-12-23", "entity": "github:goharbor/harbor", "id": "c848eb89631b", "status": "expired", "url": "https://github.com/goharbor/harbor"}
+{"date": "2026-12-23", "id": "c053dbff5303", "status": "expired", "url": "https://www.ciodive.com/news/industry-specific-AI-seeking-ROI/876613/"}
+{"date": "2026-12-23", "id": "b14f3ef78aaf", "status": "expired", "url": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/"}
+{"date": "2026-12-23", "id": "abe856ce0b36", "status": "expired", "url": "https://www.getzep.com/blog/zep-post-quantum-encryption/"}
+{"date": "2026-12-23", "id": "9c806a093d59", "status": "expired", "url": "https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/"}
+{"date": "2026-12-23", "id": "8c371d069bd2", "status": "expired", "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/"}
+{"date": "2026-12-23", "id": "89f391908513", "status": "expired", "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"}
+{"date": "2026-12-23", "id": "8746c38a0033", "status": "expired", "url": "https://www.infoq.com/news/2026/12/openai-chatgpt-llm-ad-stack/"}
+{"date": "2026-12-23", "id": "783d66600e02", "status": "expired", "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/"}
+{"date": "2026-12-23", "id": "6e0f5f767cf9", "status": "expired", "url": "https://www.infoq.com/news/2026/12/aws-api-gateway-api-portal/"}
+{"date": "2026-12-23", "id": "45951607cfe5", "status": "expired", "url": "https://www.cncf.io/blog/2026/12/07/choosing-a-vendor-neutral-ai-coding-harness/"}
+{"date": "2026-12-23", "id": "3ecdc42e3ef8", "status": "expired", "url": "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/"}
+{"date": "2026-12-23", "id": "34c26de2c145", "status": "expired", "url": "https://www.cs.cmu.edu/~cdm/resources/GoedelvonNeumann.pdf"}
+{"date": "2026-12-23", "id": "33c35c98ec0c", "status": "expired", "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4"}
+{"date": "2026-12-23", "id": "3004f5d5b76a", "status": "expired", "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/"}
+{"date": "2026-12-23", "id": "2e932451b7e4", "status": "expired", "url": "https://www.hrdive.com/news/eeoc-obtains-50k-for-black-dental-assistant-allegedly-subjected-to-racial/876586/"}
+{"date": "2026-12-23", "id": "2534ccedf7a6", "status": "expired", "url": "https://www.hrdive.com/news/accenture-terminates-americas-ceo-over-relationship-with-employee/876582/"}
+{"date": "2026-12-23", "id": "2337df517491", "status": "expired", "url": "https://www.hrdive.com/news/eeoc-pregnancy-bias-lawsuit-may-proceed-despite-texas-court-finding-pwfa/876596/"}
+{"date": "2026-12-23", "id": "1157ce15155e", "status": "expired", "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia"}
+{"date": "2026-12-23", "id": "0096398455d6", "status": "expired", "url": "https://www.ciodive.com/news/td-bank-yum-brands-appoint-chief-ai-officers/876494/"}
