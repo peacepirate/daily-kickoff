@@ -3445,3 +3445,7 @@
 {"date": "2026-12-24", "entity": "github:ethanplusai/sellbird", "id": "3ac18e873961", "status": "expired", "url": "https://github.com/ethanplusai/sellbird"}
 {"date": "2026-12-24", "id": "24a8f2c77de8", "status": "expired", "url": "https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup"}
 {"date": "2026-12-24", "id": "2260742e2399", "status": "expired", "url": "https://www.cncf.io/blog/2026/12/08/is-your-language-runtime-part-of-the-app-or-part-of-the-platform/"}
+{"id": "1e0198aae76c", "published": "2026-12-24", "status": "published", "url": "https://www.infoq.com/news/2026/12/databricks-software-factory/"}
+{"id": "36b8c8da5c1d", "published": "2026-12-24", "status": "published", "url": "https://www.ciodive.com/news/scaling-ai-playbook-gartner-costs/886675/"}
+{"id": "d8489b1ca6c3", "published": "2026-12-24", "status": "published", "url": "https://martinfowler.com/fragments/2026-12-21.html"}
+{"entity": "github:anthropics/sandbox-runtime", "id": "deec1081721e", "published": "2026-12-24", "status": "published", "url": "https://github.com/anthropics/sandbox-runtime"}
