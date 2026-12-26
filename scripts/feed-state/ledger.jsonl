@@ -3486,3 +3486,30 @@
 {"id": "46fe245fc835", "published": "2026-12-25", "status": "published", "url": "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/"}
 {"id": "d87c959edc59", "published": "2026-12-25", "status": "published", "url": "https://www.infoq.com/news/2026/12/testing-AI-systems/"}
 {"id": "79b5c6c87644", "published": "2026-12-25", "status": "published", "url": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/"}
+{"date": "2026-12-26", "id": "c3f09afb02ac", "status": "expired", "url": "https://www.zyte.com/blog/build-maintain-web-scraping-pipelines-zyte-agent/"}
+{"date": "2026-12-26", "id": "b966c4ff111b", "status": "expired", "url": "https://www.cncf.io/blog/2026/12/10/more-than-fake-nodes-who-uses-kwok-and-how/"}
+{"date": "2026-12-26", "id": "b9382a098cc3", "status": "expired", "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"}
+{"date": "2026-12-26", "id": "a894a8967ae8", "status": "expired", "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"}
+{"date": "2026-12-26", "id": "a7d8fa5a715c", "status": "expired", "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-more-ai-can-do-the-more-purpose-matters"}
+{"date": "2026-12-26", "id": "a45578a6a063", "status": "expired", "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/"}
+{"date": "2026-12-26", "id": "a2ad63325b39", "status": "expired", "url": "https://www.hrdive.com/news/employees-dont-trust-the-anonymity-of-workplace-surveys/876995/"}
+{"date": "2026-12-26", "id": "a180b5870445", "status": "expired", "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/"}
+{"date": "2026-12-26", "id": "9d5126d864ba", "status": "expired", "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"}
+{"date": "2026-12-26", "id": "87d64e08ad9e", "status": "expired", "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/"}
+{"date": "2026-12-26", "id": "7be6888ac74d", "status": "expired", "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"}
+{"date": "2026-12-26", "entity": "github:mervinpraison/praisonai", "id": "7af51f043b61", "status": "expired", "url": "https://github.com/MervinPraison/PraisonAI"}
+{"date": "2026-12-26", "id": "7932bc3b69ba", "status": "expired", "url": "https://stackoverflow.blog/2026/12/10/no-dumb-questions-local-ai/"}
+{"date": "2026-12-26", "id": "75a473dda0ae", "status": "expired", "url": "https://arize.com/blog/lens-see-how-people-interact-with-your-agent/"}
+{"date": "2026-12-26", "id": "73059297f13a", "status": "expired", "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/"}
+{"date": "2026-12-26", "id": "5bdd831451c6", "status": "expired", "url": "https://www.ciodive.com/news/citi-ally-charles-schwab-AI-value/877028/"}
+{"date": "2026-12-26", "id": "58d7fa41be58", "status": "expired", "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/"}
+{"date": "2026-12-26", "id": "589182daa72f", "status": "expired", "url": "https://www.hrdive.com/news/pregnant-workers-fairness-act-5th-circuit-supreme-court/876982/"}
+{"date": "2026-12-26", "id": "4c762e823ac8", "status": "expired", "url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/"}
+{"date": "2026-12-26", "id": "4466085ff419", "status": "expired", "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/"}
+{"date": "2026-12-26", "id": "3492d036a724", "status": "expired", "url": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/"}
+{"date": "2026-12-26", "entity": "github:weave-os/router", "id": "2619ce1c2c98", "status": "expired", "url": "https://github.com/weave-os/router"}
+{"date": "2026-12-26", "entity": "github:kkkkhazix/khazix-skills", "id": "223708bc50ca", "status": "expired", "url": "https://github.com/KKKKhazix/khazix-skills"}
+{"date": "2026-12-26", "id": "1eb316b6d5ce", "status": "expired", "url": "https://www.cncf.io/blog/2026/12/10/federated-anchors-simplifying-linkerd-multicluster-trust-and-certificate-rotation/"}
+{"date": "2026-12-26", "id": "14e78f973fe1", "status": "expired", "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/"}
+{"date": "2026-12-26", "id": "11776db15111", "status": "expired", "url": "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/"}
+{"date": "2026-12-26", "id": "033809cd5655", "status": "expired", "url": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/"}
