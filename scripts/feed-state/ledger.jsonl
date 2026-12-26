@@ -3513,3 +3513,8 @@
 {"date": "2026-12-26", "id": "14e78f973fe1", "status": "expired", "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/"}
 {"date": "2026-12-26", "id": "11776db15111", "status": "expired", "url": "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/"}
 {"date": "2026-12-26", "id": "033809cd5655", "status": "expired", "url": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/"}
+{"id": "0f61f03871cb", "published": "2026-12-26", "status": "published", "url": "https://www.infoq.com/presentations/prioritizing-technical-debt-business-case/"}
+{"id": "1bb7eec51b98", "published": "2026-12-26", "status": "published", "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/"}
+{"id": "42508ba3872b", "published": "2026-12-26", "status": "published", "url": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/"}
+{"id": "63fead2cdcbe", "published": "2026-12-26", "status": "published", "url": "https://www.together.ai/blog/skypilot-gpu-clusters"}
+{"entity": "github:future-agi/future-agi", "id": "9dd1adbb78c7", "published": "2026-12-26", "status": "published", "url": "https://github.com/future-agi/future-agi"}
