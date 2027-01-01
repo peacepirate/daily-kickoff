@@ -3654,3 +3654,10 @@
 {"date": "2027-01-01", "id": "2934b9bf6081", "status": "expired", "url": "https://news.ycombinator.com/item?id=50927980"}
 {"date": "2027-01-01", "id": "152f965aeb23", "status": "expired", "url": "https://blog.cloudflare.com/radar-2026-year-in-review/"}
 {"date": "2027-01-01", "id": "003ad1a05d5f", "status": "expired", "url": "https://www.cncf.io/blog/2026/12/16/the-neuroinclusive-social-contract-one-year-of-neurodiversity-in-the-cloud-native-ecosystem/"}
+{"id": "b58e34648b01", "published": "2027-01-01", "status": "published", "url": "https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql/"}
+{"id": "f0939ed42a26", "published": "2027-01-01", "status": "published", "url": "https://www.infoq.com/news/2026/12/AI-work-software-engineer/"}
+{"id": "13a2e0c45bf1", "published": "2027-01-01", "status": "published", "url": "https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/"}
+{"id": "f1ae40b8f953", "published": "2027-01-01", "status": "published", "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"}
+{"id": "e1e5ff128266", "published": "2027-01-01", "status": "published", "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/"}
+{"id": "0536274760c7", "published": "2027-01-01", "status": "published", "url": "https://www.ciodive.com/news/CIO-predictions-AI-enterprise-tech/886702/"}
+{"entity": "github:davidhdev/react-bits", "id": "3324c5047354", "published": "2027-01-01", "status": "published", "url": "https://github.com/DavidHDev/react-bits"}
