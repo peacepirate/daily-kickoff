@@ -3680,3 +3680,10 @@
 {"date": "2027-01-02", "id": "1dbb463733fe", "status": "expired", "url": "https://www.cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer/"}
 {"date": "2027-01-02", "id": "100475575b22", "status": "expired", "url": "https://www.ciodive.com/news/marriott-international-naveen-manga-tech-chief/886239/"}
 {"date": "2027-01-02", "entity": "github:nvidia/physicsnemo", "id": "0db5fdc0d099", "status": "expired", "url": "https://github.com/NVIDIA/physicsnemo"}
+{"id": "d8e7c719590e", "published": "2027-01-02", "status": "published", "url": "https://stackoverflow.blog/2027/01/01/no-dumb-questions-mcp/"}
+{"id": "739a2bee4202", "published": "2027-01-02", "status": "published", "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"}
+{"id": "1d4210ddb63b", "published": "2027-01-02", "status": "published", "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/"}
+{"id": "35e291d5ffc8", "published": "2027-01-02", "status": "published", "url": "https://www.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/"}
+{"id": "4f9a7fc60563", "published": "2027-01-02", "status": "published", "url": "https://www.hrdive.com/news/employers-scale-food-budgets-to-meet-rising-attendance/886508/"}
+{"id": "52cf3ca1129d", "published": "2027-01-02", "status": "published", "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/"}
+{"entity": "github:mlflow/mlflow", "id": "569f39c39ba7", "published": "2027-01-02", "status": "published", "url": "https://github.com/mlflow/mlflow"}
